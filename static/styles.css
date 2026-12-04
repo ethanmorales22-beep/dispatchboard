@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 960px; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 0.5rem; text-align: left; }
+tr.overdue { background: #fdecec; }
+.pill { border-radius: 999px; padding: 0.1rem 0.6rem; font-size: 0.8rem; font-weight: 600; }
+.pill.stat { background: #b91c1c; color: #fff; }
+.pill.urgent { background: #f59e0b; color: #111; }
+.pill.routine { background: #e5e7eb; color: #111; }
+button { cursor: pointer; }

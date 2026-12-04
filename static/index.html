@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DispatchBoard — Time-Critical Shipments</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>DispatchBoard</h1>
+    <p>Time-critical shipments, in the order a dispatcher works them:
+       overdue first, then STAT, then earliest pickup deadline.</p>
+  </header>
+  <main>
+    <table>
+      <thead>
+        <tr><th>ID</th><th>Priority</th><th>Route</th><th>Pickup by</th>
+            <th>Status</th><th>Driver</th><th></th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="empty" hidden>No shipments yet — POST one to /api/shipments or run seed.py.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
